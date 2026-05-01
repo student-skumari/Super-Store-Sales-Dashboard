@@ -87,4 +87,5 @@ Sales and profit peak during year-end (seasonal trend)
 Office supplies and phones are best-selling categories
 COD dominates payment preference
 Standard shipping is most popular
-📷 Dashboard Snapshot
+
+[Dashboard Snapshot](https://github.com/student-skumari/Super-Store-Sales-Dashboard/blob/main/super%20store%20sales%20dashboard.pdf)
